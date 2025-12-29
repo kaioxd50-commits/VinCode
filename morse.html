@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vin.Code — Nivel 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Vin.Code</h1>
+
+        <div class="box">
+            <p class="morse">
+                -- .- -.-- --- .-.  
+                .- -- .- .-.  
+                -. ---  
+                . ...  
+                ..- -. .-  
+                .--. .-. --- -- . ... .-  
+                . ...  
+                ..- -. .-  
+                .. -. - . -. -.-. .. --- -.
+            </p>
+
+            <input type="text" id="answer" placeholder="¿Qué dice el mensaje?">
+            <button onclick="goToDrive()">Continuar</button>
+        </div>
+
+        <p id="finalMessage" class="success"></p>
+    </div>
+
+    <script src="morse.js"></script>
+</body>
+</html>
+
